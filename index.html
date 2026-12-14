@@ -1439,7 +1439,7 @@
     const copyEmailBtn = document.getElementById('copyEmailBtn');
     copyEmailBtn.addEventListener('click', async () => {
       try {
-        await navigator.clipboard.writeText('contato@savolth.com');
+        await navigator.clipboard.writeText('contato@savolth.com.br');
         const originalText = copyEmailBtn.textContent;
         copyEmailBtn.textContent = '✓ E-MAIL COPIADO!';
         setTimeout(() => {
